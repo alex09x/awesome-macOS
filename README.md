@@ -263,6 +263,7 @@
 ### Terminal
 
 - [iTerm 2](https://www.iterm2.com/) - A terminal emulator. [![Open-Source Software][OSS Icon]](https://github.com/gnachman/iTerm2) ![Freeware][Freeware Icon]
+- [Tako](https://takocore.com) - Native terminal with a session sidebar, tiled and floating panes, and search across every tab's history. [![Open-Source Software][OSS Icon]](https://github.com/alex09x/tako) ![Freeware][Freeware Icon]
 
 
 ### Utilities
